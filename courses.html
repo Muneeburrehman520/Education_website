@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - EduLearn</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header (same as index.html) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2><i class="fas fa-graduation-cap"></i> EduLearn</h2>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-toggler">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Courses</h1>
+            <p>Explore our wide range of courses designed to boost your career</p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses">
+        <div class="container">
+            <div class="courses-filter">
+                <button class="filter-btn active" data-filter="all">All Courses</button>
+                <button class="filter-btn" data-filter="beginner">Beginner</button>
+                <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+                <button class="filter-btn" data-filter="advanced">Advanced</button>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card interactive" data-level="beginner">
+                    <div class="course-img">
+                        <img src="./assets/photo4.jpg" alt="Web Development">
+                        <div class="course-overlay">
+                            <div class="course-info">
+                                <h3>Full Stack Web Development</h3>
+                                <p>Learn to build modern web applications from front-end to back-end with HTML, CSS, JavaScript, Node.js and more.</p>
+                                <div class="course-details">
+                                    <div class="detail-item">
+                                        <i class="far fa-clock"></i>
+                                        <span>12 Weeks</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fas fa-signal"></i>
+                                        <span>Beginner</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fas fa-users"></i>
+                                        <span>45 Students</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <a href="#" class="btn btn-primary">Enroll Now</a>
+                                    <a href="#" class="btn btn-outline">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Full Stack Web Development</h3>
+                        <p>Learn to build modern web applications from front-end to back-end.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 12 Weeks</span>
+                            <span><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                        <div class="course-price">$199</div>
+                    </div>
+                </div>
+                
+                <!-- More course cards with similar structure -->
+                <div class="course-card interactive" data-level="intermediate">
+                    <div class="course-img">
+                        <img src="./assets/photo5.jpg" alt="Data Science">
+                        <div class="course-overlay">
+                            <div class="course-info">
+                                <h3>Data Science & Analytics</h3>
+                                <p>Master data analysis, visualization, and machine learning techniques using Python, R, and popular data science libraries.</p>
+                                <div class="course-details">
+                                    <div class="detail-item">
+                                        <i class="far fa-clock"></i>
+                                        <span>16 Weeks</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fas fa-signal"></i>
+                                        <span>Intermediate</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fas fa-users"></i>
+                                        <span>32 Students</span>
+                                    </div>
+                                </div>
+                                <div class="course-actions">
+                                    <a href="#" class="btn btn-primary">Enroll Now</a>
+                                    <a href="#" class="btn btn-outline">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>Data Science & Analytics</h3>
+                        <p>Master data analysis, visualization, and machine learning techniques.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 16 Weeks</span>
+                            <span><i class="fas fa-signal"></i> Intermediate</span>
+                        </div>
+                        <div class="course-price">$249</div>
+                    </div>
+                </div>
+                
+                <!-- Additional course cards would go here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer class="footer">
+        <!-- Same footer content as index.html -->
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
